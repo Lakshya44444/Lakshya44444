@@ -1,4 +1,4 @@
-<img src="./assets/header.svg" alt="Lakshya Gupta" width="100%"/>
+<img src="./assets/header.png" alt="Lakshya Gupta" width="100%"/>
 
 Hi! I'm in the Integrated M.Tech (Geological Technology) programme at IIT Roorkee and a
 Research Intern at ICED.
@@ -8,9 +8,6 @@ on **AI agents** (LangGraph, LangChain, LangSmith, evals), some **deep learning*
 signals and images, and the occasional seismogram that won't behave.
 
 **Stuff I use:** Python · PyTorch · TensorFlow · scikit-learn · ObsPy · LangGraph · Linux / HPC · Git
-
-**Something I made:** [Kachra Report Card](https://github.com/Lakshya44444/safe) — a waste-segregation
-reporting platform; won 2nd prize at SOCIOTHON 2026.
 
 <br/>
 
