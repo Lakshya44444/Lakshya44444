@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380">
+<defs>
+<pattern id="sand" width="14" height="14" patternUnits="userSpaceOnUse">
+<rect width="14" height="14" fill="#efe5c9"/><circle cx="3" cy="4" r="1.1" fill="#9c8a62"/>
+<circle cx="10" cy="10" r="1.1" fill="#9c8a62"/><circle cx="11" cy="3" r=".7" fill="#9c8a62"/></pattern>
+<pattern id="shale" width="24" height="10" patternUnits="userSpaceOnUse">
+<rect width="24" height="10" fill="#e4ddd0"/><path d="M2 5h9M14 5h8" stroke="#6f675b" stroke-width="1.2"/></pattern>
+<pattern id="lime" width="32" height="16" patternUnits="userSpaceOnUse">
+<rect width="32" height="16" fill="#f1dcc4"/><path d="M0 0H32M0 8H32M8 0V8M24 8V16" stroke="#b9866a" stroke-width="1"/></pattern>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+<path d="M20 0H0V20" fill="none" stroke="#ece6d8" stroke-width="1"/></pattern>
+</defs>
+<style>
+.h{font:700 22px Georgia,'Times New Roman',serif;fill:#2b2b2b}
+.t{font:600 17px Georgia,'Times New Roman',serif;fill:#2b2b2b}
+.code{font:700 14px 'Courier New',monospace;fill:#c8553d}
+.s{font:14px 'Courier New',monospace;fill:#5a554d}
+.n{font:italic 13px Georgia,serif;fill:#8a8378}
+.lay{opacity:0;animation:dep .9s ease-out forwards}
+@keyframes dep{from{opacity:0;transform:translateY(-14px)}to{opacity:1;transform:translateY(0)}}
+.arrow{animation:bob 2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-4px)}}
+</style>
+<rect width="1000" height="380" rx="12" fill="#fbf8f1"/>
+<rect width="1000" height="380" rx="12" fill="url(#grid)"/>
+<text x="90" y="40" class="h">my stratigraphy</text>
+<text x="90" y="58" class="n">youngest at the top, still depositing</text>
+<g class="lay" style="animation-delay:1.4s"><rect x="90" y="70" width="170" height="70" fill="url(#lime)"/><path d="M90,70 L104,73 L118,67 L132,73 L147,67 L161,73 L175,67 L189,73 L203,67 L218,73 L232,67 L246,73 L260,67" fill="none" stroke="#2b2b2b" stroke-width="1.4"/><line x1="260" y1="105.0" x2="300" y2="105.0" stroke="#8a8378" stroke-dasharray="3 3"/><text x="312" y="101.0" class="t"><tspan class="code">Unit C</tspan>  Agentic AI &amp; LLM engineering</text><text x="312" y="123.0" class="s">LangGraph · LangChain · LangSmith · evals</text></g><g class="lay" style="animation-delay:0.7s"><rect x="90" y="140" width="170" height="90" fill="url(#shale)"/><path d="M90,140 L260,140" fill="none" stroke="#2b2b2b" stroke-width="1.4"/><line x1="260" y1="185.0" x2="300" y2="185.0" stroke="#8a8378" stroke-dasharray="3 3"/><text x="312" y="181.0" class="t"><tspan class="code">Unit B</tspan>  Deep learning &amp; computer vision</text><text x="312" y="203.0" class="s">PyTorch · TensorFlow · CNNs on signals &amp; images</text></g><g class="lay" style="animation-delay:0.0s"><rect x="90" y="230" width="170" height="110" fill="url(#sand)"/><path d="M90,230 L260,230" fill="none" stroke="#2b2b2b" stroke-width="1.4"/><line x1="260" y1="285.0" x2="300" y2="285.0" stroke="#8a8378" stroke-dasharray="3 3"/><text x="312" y="281.0" class="t"><tspan class="code">Unit A</tspan>  Geology &amp; seismology</text><text x="312" y="303.0" class="s">ObsPy · waveform processing · HPC</text></g>
+<rect x="90" y="70" width="170" height="270" fill="none" stroke="#2b2b2b" stroke-width="1.6"/>
+<g class="arrow"><path d="M60,330 V80" stroke="#c8553d" stroke-width="1.6" fill="none"/>
+<path d="M54,90 L60,78 L66,90" fill="none" stroke="#c8553d" stroke-width="1.6"/></g>
+<text x="52" y="205.0" class="n" transform="rotate(-90 52 205.0)" text-anchor="middle">time</text>
+<text x="90" y="368" class="n">section measured at IIT Roorkee · scale: not to scale</text>
+</svg>
